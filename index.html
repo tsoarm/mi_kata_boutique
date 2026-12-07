@@ -1,156 +1,133 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio | Razafimahenina_falimiarantsoa</title>
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Court Kicks – Accueil</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-<aside class="profil">
-  <div class="photo">
-    <img src="img/logo_fals.jpg" alt="Photo de Falimiarantsoa">
-  </div>
-  <h1 class="raz">RAZ Falimiarantsoa</h1>
-  <p class="metier">Développeur web junior</p>
-
-  <nav aria-label="Navigation principale">
-    <a href="#apropos">À propos</a>
-    <a href="#competences">Compétences</a>
-    <a href="#parcours">Diplômes</a>
-    <a href="#projets">Projets</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <p class="ville">Antsirabe, Madagascar</p>
-</aside>
-
-<main>
-
-  <section id="apropos" class="intro">
-    <h2>Je construis des sites simples (HTML et CSS), logos vectoriels (Adobe Illustrator), Modelisation 3D (Autodesk Maya) </h2>
-    <p>
-      Étudiant passionné par le développement web, j'apprends chaque jour à
-      transformer une idée en page claire et agréable à utiliser. J'aime le
-      code propre, les mises en page bien pensées et les projets qui servent
-      à quelque chose.
-    </p>
-    <p>
-      Je cherche un stage ou une première expérience pour mettre mes
-      compétences en pratique et progresser au sein d'une équipe.
-    </p>
-    <div class="chiffres">
-      <p><strong>5</strong> projets réalisés</p>
-      <p><strong>3</strong> langages maîtrisés</p>
-      <p><strong>2</strong> ans d'études</p>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">🏀Mi_Kata basket</a>
+      <nav class="menu">
+        <a href="index.html">📍Accueil</a>
+        <a href="autres_pages/carte.html">🛒La boutique</a>
+        <a href="autres_pages/galerie.html">📷Galerie</a>
+        <a href="autres_pages/contact.html">📞Contact</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <section id="competences">
-    <h2>Compétences</h2>
-    <ul class="barres">
-      <li>
-        <span class="nom">HTML</span>
-        <span class="piste"><span class="niveau n90"></span></span>
-        <span class="valeur">90 %</span>
-      </li>
-      <li>
-        <span class="nom">CSS</span>
-        <span class="piste"><span class="niveau n85"></span></span>
-        <span class="valeur">85 %</span>
-      </li>
-      <li>
-        <span class="nom">PHP</span>
-        <span class="piste"><span class="niveau n25"></span></span>
-        <span class="valeur">25 %</span>
-      </li>
-      <li>
-        <span class="nom">MySQL</span>
-        <span class="piste"><span class="niveau n40"></span></span>
-        <span class="valeur">40 %</span>
-      </li>
-      <li>
-        <span class="nom">JavaScript</span>
-        <span class="piste"><span class="niveau n40"></span></span>
-        <span class="valeur">40 %</span>
-      </li>
-    </ul>
-    <p class="qualites">
-      <span>Rigoureux</span>
-      <span>Curieux</span>
-      <span>Esprit d'équipe</span>
-      <span>Autonome</span>
-    </p>
-  </section>
+  <main>
+    <section class="hero" id="accueil">
+      <div class="conteneur">
+        <div>
+          <p class="sur-titre">SNEAKERS &amp; BASKETBALL – ANTANANARIVO</p>
+          <h1>Du terrain à la rue, chaussez le jeu.</h1>
+          <p class="intro">Sneakers, chaussures de basket, chaussettes et accessoires, sélectionnés pour le terrain comme pour la ville.</p>
+          <div class="actions">
+            <a class="bouton" href="autres_pages/carte.html">Voir la boutique</a>
+            <a class="bouton bouton-contour" href="#nous-trouver">Nous trouver</a>
+          </div>
+        </div>
+        <div class="photo"><img src="img/redwithbask.jpg" alt="Paire de sneakers rouges à côté d’un ballon de basket devant un mur de briques" style="object-position: 50% 83%"></div>
+      </div>
+    </section>
 
-  <section id="parcours">
-    <h2>Diplômes et parcours</h2>
-    <ol class="frise">
-      <li>
-        <p class="annee">2028 – 2029</p>
-        <h3>Licence en informatique</h3>
-        <p>Université Adventist Zurcher, Antsirabe. Développement web, bases de données, programmation.</p>
-      </li>
-      <li>
-        <p class="annee">2024</p>
-        <h3>Certificat en graphic design</h3>
-        <p>CFPM Antsirabe. Formation pratique en Adobe PS, AI et Figma.</p>
-      </li>
-      <li>
-        <p class="annee">2017 - 2018</p>
-        <h3>Baccalauréat série A2</h3>
-        <p>Lycée Amparafaravola, Ambatondrazaka.</p>
-      </li>
-    </ol>
-  </section>
+    <section class="section histoire">
+      <div class="conteneur">
+        <h2>Notre histoire</h2>
+        <p>Depuis 2019, Court Kicks réunit la passion du basket et de la sneaker culture. Chaque paire est choisie avec soin auprès de fournisseurs que nous connaissons par leur nom.</p>
+        <div class="valeurs">
+          <article class="valeur">
+            <h3>Authentique</h3>
+            <p>Des paires 100 % originales, sélectionnées auprès de fournisseurs fiables.</p>
+          </article>
+          <article class="valeur">
+            <h3>Performance</h3>
+            <p>Amorti, maintien et adhérence pensés pour les matchs comme pour l’entraînement.</p>
+          </article>
+          <article class="valeur">
+            <h3>Conseillé</h3>
+            <p>Un essayage en boutique pour trouver la bonne pointure et le bon modèle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-  <section id="projets">
-    <h2>Projets</h2>
-    <div class="projets">
-      <article class="projet grand">
-        <h3>Site Emerald_Sea</h3>
-        <p>Site pour une vente des chaussures et accesoires en ligne, réalisé en HTML et CSS purs, avec une mise en page adaptée au téléphone.</p>
-        <a href="autre_pages/emerald/index.html" target="blank">Voir</a>
-        <p class="outils"><span>HTML</span><span>CSS</span></p>
-      </article>
-      <article class="projet">
-        <h3>Gestion des étudiants</h3>
-        <p>Liste, ajout, modification et suppression d'étudiants avec PHP et MySQL.</p>
-        <p class="outils"><span>PHP</span><span>MySQL</span></p>
-      </article>
-      <article class="projet">
-        <h3>Boutique_Mi_Kata</h3>
-        <p>Vente des chaussures en ligne fait avec HTML et CSS uniquement.</p>
-        <a href="autre_pages/Projet_Mi_Kata/index.html" target="blank">Voir</a>
-        <p class="outils"><span>HTML</span><span>CSS</span></p>
-      </article>
-      <article class="projet">
-        <h3>Formulaire d'inscription</h3>
-        <p>Formulaire complet avec tous les types de champs et un thème sombre.</p>
-        <a href="autre_pages/formulaire/index.html" target="blank">Voir</a>
+    <section class="section carte-resume">
+      <div class="conteneur">
+        <h2>La boutique</h2>
+        <p class="note">Prix en ariary (Ar).</p>
+        <table class="tableau">
+          <thead>
+            <tr>
+              <th>Produit</th>
+              <th>Description</th>
+              <th class="prix">Prix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th><img class="vignette" src="img/greybask.jpg" alt="" style="object-position: 50% 58%" loading="lazy">Sneakers urbaines</th><td>Cuir et mesh, semelle amortie</td><td class="prix">180 000 Ar</td></tr>
+            <tr><th><img class="vignette" src="img/baskred.jpg" alt="" style="object-position: 72% 55%" loading="lazy">Chaussures de basket</th><td>Maintien cheville, grip parquet</td><td class="prix">250 000 Ar</td></tr>
+            <tr><th><img class="vignette" src="img/futbask.jpg" alt="" style="object-position: 50% 55%" loading="lazy">Sneakers édition limitée</th><td>Coloris exclusif, série numérotée</td><td class="prix">350 000 Ar</td></tr>
+            <tr><th><img class="vignette" src="img/whitebask.jpg" alt="" style="object-position: 50% 45%" loading="lazy">Chaussettes de basket</th><td>Lot de 3, renfort talon</td><td class="prix">15 000 Ar</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-        <p class="outils"><span>HTML</span><span>CSS</span></p>
-      </article>
+    <section class="section galerie-resume">
+      <div class="conteneur">
+        <h2>Galerie</h2>
+        <div class="grille-photos">
+          <div class="photo"><img src="img/baskred.jpg" alt="Paire de chaussures de basket blanches, rouges et bleues exposée sur une étagère" style="object-position: 72% 50%" loading="lazy"></div>
+          <div class="photo"><img src="img/baskgreen.jpg" alt="Chaussure de basket blanche et verte posée au sol devant les casiers" style="object-position: 35% 50%" loading="lazy"></div>
+          <div class="photo"><img src="img/greybask.jpg" alt="Sneakers urbaines grises et blanches sur un terrain extérieur" style="object-position: 50% 65%" loading="lazy"></div>
+          <div class="photo"><img src="img/withbask.jpg" alt="Joueur de basket en train de dribbler sur un terrain extérieur" style="object-position: 50% 60%" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trouver" id="nous-trouver">
+      <div class="conteneur">
+        <div>
+          <h2>Nous trouver</h2>
+          <p>Rue de l’Indépendance, Antananarivo</p>
+          <p>Téléphone : 038 64 931 13</p>
+          <p>mikata.boutique@gmail.com</p>
+          <h3>Horaires</h3>
+          <ul>
+            <li>Lundi – vendredi : 7h – 19h</li>
+            <li>Samedi : 8h – 20h</li>
+            <li>Dimanche : 8h – 14h</li>
+          </ul>
+        </div>
+        <form class="formulaire" action="#" method="post">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="vous@exemple.com">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Votre message"></textarea>
+          <button class="bouton" type="submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="defilement">
+      <div class="groupe">
+        <p>© 2026 Court Kicks_Mikata</p>
+        <p>Site fictif réalisé pour un projet HTML &amp; CSS</p>
+      </div>
+      <div class="groupe" aria-hidden="true">
+        <p>© 2026 Court Kicks_Mikata</p>
+        <p>Site fictif réalisé pour un projet HTML &amp; CSS</p>
+      </div>
     </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p class="accroche">Une question, une proposition de stage ? Écrivez-moi, je réponds rapidement.</p>
-    <ul class="coordonnees">
-      <li><span>Email</span>razafimahenina.nari@zurcher.edu.mg</li>
-      <li><span>Téléphone</span>+261 38 64 931 13</li>
-      <li><span>Adresse</span>Antsirabe, Madagascar</li>
-      <li><span>LinkedIn</span>linkedin.com/in/Fals_uniq</li>
-    </ul>
-  </section>
-
-  <footer>
-    <p>© 2027 Raz falimiarantsoa. Projet HTML et CSS.</p>
   </footer>
-
-</main>
-
 </body>
 </html>
